@@ -1,4 +1,7 @@
-# IPs to be blocked
+
+# Custom blocklist for Palo Alto EDL
+# Updated: 2025-10-25
+# Columns: one IP/CIDR per line
 
 165.232.175.35/32
 
